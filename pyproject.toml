@@ -1,0 +1,37 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "cyrene"
+version = "0.3.0"
+description = "Lightweight, zero-dependency, local-first, cross-harness memory engine for AI agents"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+authors = [{ name = "zfeny" }]
+keywords = ["ai", "agent", "memory", "mcp", "claude-code", "codex", "antigravity", "local-first"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: POSIX :: Linux",
+    "Operating System :: MacOS",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Software Development :: Libraries",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/zfeny/cyrene"
+Repository = "https://github.com/zfeny/cyrene"
+Issues = "https://github.com/zfeny/cyrene/issues"
+
+[project.scripts]
+cyrene = "cyrene.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/cyrene"]

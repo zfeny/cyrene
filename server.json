@@ -1,0 +1,36 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.zfeny/cyrene",
+  "title": "Cyrene",
+  "description": "Zero-dependency, local-first, cross-harness memory engine for AI agents (Markdown + Git + FTS5).",
+  "repository": {
+    "url": "https://github.com/zfeny/cyrene",
+    "source": "github"
+  },
+  "version": "0.3.0",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "cyrene",
+      "version": "0.3.0",
+      "runtimeHint": "uvx",
+      "packageArguments": [
+        {
+          "type": "positional",
+          "value": "mcp"
+        }
+      ],
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "CYRENE_VAULT",
+          "description": "Optional path to the Markdown memory vault directory (default: ~/.local/share/cyrene-vault).",
+          "isRequired": false,
+          "isSecret": false
+        }
+      ]
+    }
+  ]
+}
