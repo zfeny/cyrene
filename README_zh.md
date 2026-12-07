@@ -135,8 +135,9 @@ cyrene lens disable
 ## 非目标与边界
 
 - **坚持零外部运行依赖**：故意不引入向量数据库、Embedding 运行时与常驻后台守护进程。
-- **Linux / macOS 优先**：依赖 POSIX 文件锁（`fcntl.flock`）与可选 Linux `systemd` 用户定时器。
+- **Linux / macOS 优先（不做原生 Windows 兼容）**：依赖 POSIX 文件锁（`fcntl.flock`）与可选 Linux `systemd` 用户定时器；Windows 环境请直接使用 WSL2。
 - **不做云端托管与重型 Web UI**：你的私有 Git 仓库就是同步层，明文 Markdown 就是界面。
+- **自用优先的维护边界**：本项目源于日常个人自用、按 MIT 协议原样开源，定位克制且不接大而全的 Feature 许愿池，也不提供一对一环境配置排障或原生 Windows 适配支持；欢迎符合零依赖红线的精简 Bug 修复 PR。
 
 ## 相关生态
 

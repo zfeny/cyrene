@@ -158,8 +158,9 @@ cyrene lens disable
 ## Non-Goals & Scope
 
 - **Zero external runtime dependencies**: Cyrene intentionally avoids vector databases, embedding runtimes, and always-on background daemons.
-- **Linux / macOS first**: Built around POSIX file locking (`fcntl.flock`) and optional Linux `systemd` user timers.
-- **No hosted cloud or Web UI**: Your private Git repository is the sync layer; Markdown files are the UI.
+- **Linux / macOS first (no native Windows support)**: Built around POSIX file locking (`fcntl.flock`) and optional Linux `systemd` user timers. On Windows, use WSL2.
+- **No hosted cloud or Web UI**: Your private Git repository is the sync layer; plain Markdown files are the UI.
+- **Personal-first maintenance**: Cyrene is built for daily personal use and shared as-is under MIT. It is intentionally small and opinionated — not a feature wishlist, and per-environment setup troubleshooting or native Windows compatibility requests are out of scope. Minimal, stdlib-only bugfix PRs are welcome.
 
 ## Related & Ecosystem
 
